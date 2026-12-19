@@ -4,27 +4,47 @@ A virtual lab I built to practice IT help desk fundamentals: Active Directory, D
 
 ## Lab Environment
 
-| Machine  | OS                         | Role                        | IP          |
-|----------|----------------------------|-----------------------------|-------------|
-| DC01     | Windows Server 2025 (Eval) | Domain Controller, DNS, DHCP | 10.0.2.10 (static) |
-| CLIENT01 | Windows 10/11              | Domain-joined employee PC   | DHCP        |
+| Machine  | OS                          | Role                          | IP                 | Specs              |
+|----------|-----------------------------|-------------------------------|--------------------|--------------------|
+| DC01     | Windows Server 2025 (Eval)  | Domain Controller, DNS, DHCP  | 10.0.2.10 (static) | 4 GB RAM, 2 CPU, 60 GB |
+| CLIENT01 | Windows 11                  | Domain-joined employee PC     | DHCP               | 8 GB RAM, 2 CPU, 80 GB |
 
-- **Hypervisor:** Oracle VirtualBox
-- **Network:** NAT Network `LabNet` — 10.0.2.0/24, gateway 10.0.2.1
-- **Domain:** `corp.lab`
+- **Host:** Windows 11, AMD Ryzen, 32 GB RAM
+- **Hypervisor:** Oracle VirtualBox 7
+- **Network:** NAT Network `LabNet`: 10.0.2.0/24, gateway 10.0.2.1, VirtualBox DHCP disabled
+- **Domain:** `corp.lab` (NetBIOS: `CORP`)
+- **DHCP scope:** 10.0.2.100 – 10.0.2.200
+- **DNS forwarders:** 8.8.8.8, 1.1.1.1
 
 ## Progress
 
-- [ ] Create NAT Network (LabNet)
-- [ ] Build DC01 and install Windows Server
-- [ ] Static IP + rename server
-- [ ] Install AD DS and promote to domain controller
-- [ ] Configure DHCP scope and DNS forwarder
+- [x] Create NAT Network (LabNet)
+- [x] Build DC01 and install Windows Server 2025 (Desktop Experience)
+- [x] Static IP, rename server, set time zone
+- [x] Install AD DS and promote to domain controller (`corp.lab`)
+- [x] Configure DHCP scope and DNS forwarders
 - [ ] Build CLIENT01 and join it to the domain
 - [ ] Create OUs, users, and groups
 - [ ] Group Policy (drive mapping, password policy)
 - [ ] File shares and NTFS permissions
 - [ ] Ticketing system (osTicket)
+
+## Build Notes
+
+1. [Host setup and lab network](docs/01-host-setup-and-network.md)
+2. [Building DC01](docs/02-build-dc01.md)
+3. [Promoting DC01 to a domain controller](docs/03-active-directory.md)
+4. [DHCP and DNS](docs/04-dhcp-and-dns.md)
+
+## Troubleshooting Tickets
+
+| #   | Issue | Category |
+|-----|-------|----------|
+| [001](tickets/001-wrong-iso.md) | VM wizard detected Windows 10 instead of Server | Software |
+| [002](tickets/002-apipa-address.md) | Server had a 169.254.x.x address | Network |
+| [003](tickets/003-vm-frozen-on-restart.md) | VM frozen on "Restarting" screen | Virtualization |
+| [004](tickets/004-adds-prereq-failed.md) | AD DS promotion prerequisite check failed | Server |
+| [005](tickets/005-dns-manager-not-connected.md) | DNS Manager options grayed out | Server |
 
 ## Repository Layout
 
@@ -36,4 +56,4 @@ screenshots/   Images referenced in docs and tickets
 
 ## Skills Practiced
 
-Active Directory · DNS · DHCP · Group Policy · Windows Server · Windows 10/11 · Virtualization · Networking (TCP/IP) · Troubleshooting · Documentation
+Active Directory · DNS · DHCP · Windows Server 2025 · Virtualization (VirtualBox) · TCP/IP addressing · PowerShell · Troubleshooting · Documentation
