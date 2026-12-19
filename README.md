@@ -7,7 +7,7 @@ A virtual lab I built to practice IT help desk fundamentals: Active Directory, D
 | Machine  | OS                          | Role                          | IP                 | Specs              |
 |----------|-----------------------------|-------------------------------|--------------------|--------------------|
 | DC01     | Windows Server 2025 (Eval)  | Domain Controller, DNS, DHCP  | 10.0.2.10 (static) | 4 GB RAM, 2 CPU, 60 GB |
-| CLIENT01 | Windows 11                  | Domain-joined employee PC     | DHCP               | 8 GB RAM, 2 CPU, 80 GB |
+| CLIENT01 | Windows 11 Pro              | Domain-joined employee PC     | DHCP               | 8 GB RAM, 2 CPU, 80 GB |
 
 - **Host:** Windows 11, AMD Ryzen, 32 GB RAM
 - **Hypervisor:** Oracle VirtualBox 7
@@ -23,7 +23,8 @@ A virtual lab I built to practice IT help desk fundamentals: Active Directory, D
 - [x] Static IP, rename server, set time zone
 - [x] Install AD DS and promote to domain controller (`corp.lab`)
 - [x] Configure DHCP scope and DNS forwarders
-- [ ] Build CLIENT01 and join it to the domain
+- [x] Build CLIENT01 (Windows 11 Pro) and join it to the domain
+- [x] Create first domain user and sign in (`CORP\jsmith`)
 - [ ] Create OUs, users, and groups
 - [ ] Group Policy (drive mapping, password policy)
 - [ ] File shares and NTFS permissions
@@ -35,6 +36,7 @@ A virtual lab I built to practice IT help desk fundamentals: Active Directory, D
 2. [Building DC01](docs/02-build-dc01.md)
 3. [Promoting DC01 to a domain controller](docs/03-active-directory.md)
 4. [DHCP and DNS](docs/04-dhcp-and-dns.md)
+5. [Building CLIENT01 and joining the domain](docs/05-client01.md)
 
 ## Troubleshooting Tickets
 
@@ -45,6 +47,8 @@ A virtual lab I built to practice IT help desk fundamentals: Active Directory, D
 | [003](tickets/003-vm-frozen-on-restart.md) | VM frozen on "Restarting" screen | Virtualization |
 | [004](tickets/004-adds-prereq-failed.md) | AD DS promotion prerequisite check failed | Server |
 | [005](tickets/005-dns-manager-not-connected.md) | DNS Manager options grayed out | Server |
+| [006](tickets/006-git-nothing-to-commit.md) | Git said "nothing to commit" after adding files | Tools / Git |
+| [007](tickets/007-new-user-cannot-sign-in.md) | New domain user can't sign in on first login | Account |
 
 ## Repository Layout
 
@@ -56,4 +60,4 @@ screenshots/   Images referenced in docs and tickets
 
 ## Skills Practiced
 
-Active Directory · DNS · DHCP · Windows Server 2025 · Virtualization (VirtualBox) · TCP/IP addressing · PowerShell · Troubleshooting · Documentation
+Active Directory · DNS · DHCP · Windows Server 2025 · Virtualization (VirtualBox) · TCP/IP addressing · Domain join · User account management · PowerShell · Git · Troubleshooting · Documentation
