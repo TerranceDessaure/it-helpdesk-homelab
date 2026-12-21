@@ -25,6 +25,7 @@ A virtual lab I built to practice IT help desk fundamentals: Active Directory, D
 - [x] Configure DHCP scope and DNS forwarders
 - [x] Build CLIENT01 (Windows 11 Pro) and join it to the domain
 - [x] Create first domain user and sign in (`CORP\jsmith`)
+- [x] Account lockout policy via Group Policy (5 attempts / 15 min)
 - [ ] Create OUs, users, and groups
 - [ ] Group Policy (drive mapping, password policy)
 - [ ] File shares and NTFS permissions
@@ -49,6 +50,7 @@ A virtual lab I built to practice IT help desk fundamentals: Active Directory, D
 | [005](tickets/005-dns-manager-not-connected.md) | DNS Manager options grayed out | Server |
 | [006](tickets/006-git-nothing-to-commit.md) | Git said "nothing to commit" after adding files | Tools / Git |
 | [007](tickets/007-new-user-cannot-sign-in.md) | New domain user can't sign in on first login | Account |
+| [008](tickets/008-account-locked-out.md) | User locked out after failed sign-ins | Account / Group Policy |
 
 ## Repository Layout
 
@@ -60,4 +62,4 @@ screenshots/   Images referenced in docs and tickets
 
 ## Skills Practiced
 
-Active Directory · DNS · DHCP · Windows Server 2025 · Virtualization (VirtualBox) · TCP/IP addressing · Domain join · User account management · PowerShell · Git · Troubleshooting · Documentation
+Active Directory · DNS · DHCP · Windows Server 2025 · Virtualization (VirtualBox) · TCP/IP addressing · Domain join · User account management · Group Policy · Event Viewer · PowerShell · Git · Troubleshooting · Documentation
