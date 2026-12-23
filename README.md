@@ -7,7 +7,7 @@ A virtual lab I built to practice IT help desk fundamentals: Active Directory, D
 | Machine  | OS                          | Role                          | IP                 | Specs              |
 |----------|-----------------------------|-------------------------------|--------------------|--------------------|
 | DC01     | Windows Server 2025 (Eval)  | Domain Controller, DNS, DHCP  | 10.0.2.10 (static) | 4 GB RAM, 2 CPU, 60 GB |
-| CLIENT01 | Windows 11 Pro              | Domain-joined employee PC     | DHCP               | 8 GB RAM, 2 CPU, 80 GB |
+| CLIENT01 | Windows 11 Pro              | Domain-joined employee PC (Workstations OU) | DHCP               | 8 GB RAM, 2 CPU, 80 GB |
 
 - **Host:** Windows 11, AMD Ryzen, 32 GB RAM
 - **Hypervisor:** Oracle VirtualBox 7
@@ -26,7 +26,7 @@ A virtual lab I built to practice IT help desk fundamentals: Active Directory, D
 - [x] Build CLIENT01 (Windows 11 Pro) and join it to the domain
 - [x] Create first domain user and sign in (`CORP\jsmith`)
 - [x] Account lockout policy via Group Policy (5 attempts / 15 min)
-- [ ] Create OUs, users, and groups
+- [x] Create OUs (Sales, IT, HR, Workstations), security groups, and new-hire accounts
 - [ ] Group Policy (drive mapping, password policy)
 - [ ] File shares and NTFS permissions
 - [ ] Ticketing system (osTicket)
@@ -51,6 +51,7 @@ A virtual lab I built to practice IT help desk fundamentals: Active Directory, D
 | [006](tickets/006-git-nothing-to-commit.md) | Git said "nothing to commit" after adding files | Tools / Git |
 | [007](tickets/007-new-user-cannot-sign-in.md) | New domain user can't sign in on first login | Account |
 | [008](tickets/008-account-locked-out.md) | User locked out after failed sign-ins | Account / Group Policy |
+| [009](tickets/009-new-hire-onboarding.md) | Onboard new hires: OUs, security groups, users (GUI + PowerShell) | Account / Onboarding |
 | [010](tickets/010-password-change-rejected-complexity.md) | Forced password change rejected (complexity rule) | Account / Password Policy |
 
 ## Repository Layout
@@ -63,4 +64,4 @@ screenshots/   Images referenced in docs and tickets
 
 ## Skills Practiced
 
-Active Directory · DNS · DHCP · Windows Server 2025 · Virtualization (VirtualBox) · TCP/IP addressing · Domain join · User account management · Group Policy · Event Viewer · PowerShell · Git · Troubleshooting · Documentation
+Active Directory · DNS · DHCP · Windows Server 2025 · Virtualization (VirtualBox) · TCP/IP addressing · Domain join · User account management · Group Policy · Event Viewer · OUs & Security Groups · AD PowerShell · PowerShell · Git · Troubleshooting · Documentation
