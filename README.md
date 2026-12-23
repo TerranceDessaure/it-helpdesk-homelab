@@ -51,6 +51,7 @@ A virtual lab I built to practice IT help desk fundamentals: Active Directory, D
 | [006](tickets/006-git-nothing-to-commit.md) | Git said "nothing to commit" after adding files | Tools / Git |
 | [007](tickets/007-new-user-cannot-sign-in.md) | New domain user can't sign in on first login | Account |
 | [008](tickets/008-account-locked-out.md) | User locked out after failed sign-ins | Account / Group Policy |
+| [010](tickets/010-password-change-rejected-complexity.md) | Forced password change rejected (complexity rule) | Account / Password Policy |
 
 ## Repository Layout
 
