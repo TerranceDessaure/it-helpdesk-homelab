@@ -28,7 +28,7 @@ A virtual lab I built to practice IT help desk fundamentals: Active Directory, D
 - [x] Account lockout policy via Group Policy (5 attempts / 15 min)
 - [x] Create OUs (Sales, IT, HR, Workstations), security groups, and new-hire accounts
 - [ ] Group Policy (drive mapping, password policy)
-- [ ] File shares and NTFS permissions
+- [x] File shares and NTFS permissions (\\DC01\Sales, Sales-Staff only)
 - [ ] Ticketing system (osTicket)
 
 ## Build Notes
@@ -53,6 +53,7 @@ A virtual lab I built to practice IT help desk fundamentals: Active Directory, D
 | [008](tickets/008-account-locked-out.md) | User locked out after failed sign-ins | Account / Group Policy |
 | [009](tickets/009-new-hire-onboarding.md) | Onboard new hires: OUs, security groups, users (GUI + PowerShell) | Account / Onboarding |
 | [010](tickets/010-password-change-rejected-complexity.md) | Forced password change rejected (complexity rule) | Account / Password Policy |
+| [011](tickets/011-sales-shared-folder.md) | Sales shared folder (share vs NTFS) + employee transfer HR → Sales | File Shares / Permissions |
 
 ## Repository Layout
 
@@ -64,4 +65,4 @@ screenshots/   Images referenced in docs and tickets
 
 ## Skills Practiced
 
-Active Directory · DNS · DHCP · Windows Server 2025 · Virtualization (VirtualBox) · TCP/IP addressing · Domain join · User account management · Group Policy · Event Viewer · OUs & Security Groups · AD PowerShell · PowerShell · Git · Troubleshooting · Documentation
+Active Directory · DNS · DHCP · Windows Server 2025 · Virtualization (VirtualBox) · TCP/IP addressing · Domain join · User account management · Group Policy · Event Viewer · OUs & Security Groups · File Shares & NTFS Permissions · AD PowerShell · PowerShell · Git · Troubleshooting · Documentation
