@@ -27,7 +27,7 @@ A virtual lab I built to practice IT help desk fundamentals: Active Directory, D
 - [x] Create first domain user and sign in (`CORP\jsmith`)
 - [x] Account lockout policy via Group Policy (5 attempts / 15 min)
 - [x] Create OUs (Sales, IT, HR, Workstations), security groups, and new-hire accounts
-- [ ] Group Policy (drive mapping, password policy)
+- [x] Group Policy drive mapping (`Sales - Map S Drive` linked to Sales OU)
 - [x] File shares and NTFS permissions (\\DC01\Sales, Sales-Staff only)
 - [ ] Ticketing system (osTicket)
 
@@ -54,6 +54,7 @@ A virtual lab I built to practice IT help desk fundamentals: Active Directory, D
 | [009](tickets/009-new-hire-onboarding.md) | Onboard new hires: OUs, security groups, users (GUI + PowerShell) | Account / Onboarding |
 | [010](tickets/010-password-change-rejected-complexity.md) | Forced password change rejected (complexity rule) | Account / Password Policy |
 | [011](tickets/011-sales-shared-folder.md) | Sales shared folder (share vs NTFS) + employee transfer HR → Sales | File Shares / Permissions |
+| [012](tickets/012-gpo-drive-mapping.md) | Auto-map S: drive with Group Policy (root cause: clock skew) | Group Policy |
 
 ## Repository Layout
 
